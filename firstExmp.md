@@ -6,7 +6,7 @@
 ![fun](https://github.com/L-gereva/DPSP_lab/blob/main/ImageForArticle_11958(1).webp)
 [examp](https://github.com/L-gereva/DPSP_lab/blob/main/ImageForArticle_11958(1).webp)
 
-[mail-examp](mailto:lgereva20@gmail.com)
+[mail-examp](mailto:examp@gmail.com)
 
 ### Header3
 |text|number||
